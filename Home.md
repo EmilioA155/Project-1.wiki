@@ -33,7 +33,7 @@ Reads and processes pickup (P:) and drop-off (D:) commands from the interaction 
 ---
 
 ## System Diagram
-![System Diagram](path/to/parking_system_diagram.svg)
+[System Diagram](path/to/parking_system_diagram.svg)
 
 ---
 
