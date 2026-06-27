@@ -33,8 +33,8 @@ Reads and processes pickup (P:) and drop-off (D:) commands from the interaction 
 ---
 
 ## System Diagram
-[System Diagram](path/to/parking_system_diagram.svg)
-
+<img width="2720" height="3120" alt="parking_system_architecture_v2" src="https://github.com/user-attachments/assets/1f162a51-5e5c-43fb-a523-5312d55747d3" />
+ 
 ---
 
 
